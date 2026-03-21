@@ -13,6 +13,7 @@
 
 ### Experience
 - [Hansung University] Computer Science Major
+- [Hansung University] Startup Support Center Intern
 - [Qualcomm x Hsu Capston]  Symposium Selection Team
 - [University Makeus Challenge] Hsu-7th Android
 - [University Makeus Challenge] Hsu-8th Android Part Leader
