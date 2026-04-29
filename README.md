@@ -19,19 +19,22 @@
 - [University Makeus Challenge] Hsu-8th Android Part Leader
 - [Kakao x groom] 9oormtonUNIV-4th  Frontend
 - [Kakao x groom] 9oormtonUNIV-4th Seasonthon Frontend Lead
-- [Sopt- At Sopt] 36th - Android YB
-- [Sopt- At Sopt] 36th - Sopt Hackathon, AppJam
-- [Sopt- Dive Sopt] 37th - Android OB
-- [Sopt- Makers] 38th - Android Chapter
+- [SOPT- At Sopt] 36th - Android YB
+- [SOPT- At Sopt] 36th - Sopt Hackathon, AppJam
+- [SOPT- Dive Sopt] 37th - Android OB
+- [SOPT- Makers] 38th - Android Chapter
+
+### Speaker
+- [SOPT 38th Miminar] — Type-Safety Navigation + SAA
 
 ### Awards
 - 🏆[University Makeus Challenge] HSU-7th Demoday 1st prize
 - 🏆[University Makeus Challenge] 8th Hackathon 1st prize
 - 🏆[2025 Summer Conference of the Korean Digital Contents Society] Paper submission, 1st prize
 - 🏆[Korea Institute of Communications and Information Sciences] 2025 Fall Conterence 3rd prize
-- 🏆[Sopt- Dive Sopt] 37th - Sopkathon , Android - 1st prize
+- 🏆[SOPT- Dive Sopt] 37th - Sopkathon , Android - 1st prize
 - 🏆[Hansung University] Hsu Idea Contest - 2nd prize
-- 🏆[Sopt- Dive Sopt] 37th - AppJam Demoday - 1st prize
+- 🏆[SOPT- Dive Sopt] 37th - AppJam Demoday - 1st prize
 
 </br>
 <table>
