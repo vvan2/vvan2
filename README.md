@@ -36,6 +36,10 @@
 - 🏆[Hansung University] Hsu Idea Contest - 2nd prize
 - 🏆[SOPT- Dive Sopt] 37th - AppJam Demoday - 1st prize
 
+### Certification
+- SQLD
+- ADSP
+  
 </br>
 <table>
   <tr>
