@@ -37,6 +37,7 @@
 - 🏆[SOPT- Dive Sopt] 37th - AppJam Demoday - 1st prize
 
 ### Certification
+- 정보처리기사
 - SQLD
 - ADSP
   
