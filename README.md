@@ -23,6 +23,7 @@
 - [SOPT- At Sopt] 36th - Sopt Hackathon, AppJam
 - [SOPT- Dive Sopt] 37th - Android OB
 - [SOPT- Makers] 38th - Android Chapter
+- [NEXTERS] 30th - Android 
 
 ### Speaker
 - [SOPT 38th Miminar] — Type-Safety Navigation + SAA
@@ -40,6 +41,7 @@
 - 정보처리기사
 - SQLD
 - ADSP
+- Toeic Speaking(IM3)
   
 </br>
 <table>
